@@ -1,0 +1,3 @@
+# Copy to .dev.vars for local `wrangler dev` only (gitignored and scanned by check_secrets.py).
+UPSTREAM_API_KEY=CHANGE_ME
+GATEWAY_HMAC_SECRET=CHANGE_ME

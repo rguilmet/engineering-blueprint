@@ -1,0 +1,10 @@
+{
+  "schema_ver": 1,
+  "wifi_ssid": "Your_SSID",
+  "wifi_password": "Your_PASSWORD",
+  "mdns_hostname": "instrument-sample",
+  "minutesOffsetToUTC": -300,
+  "timezone_label": "EST",
+  "remote_cmd_enabled": false,
+  "remote_cmd_token": ""
+}

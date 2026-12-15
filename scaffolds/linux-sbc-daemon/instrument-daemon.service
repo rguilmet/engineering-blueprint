@@ -1,0 +1,27 @@
+[Unit]
+Description=Field Instrument Linux SBC Edge Daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=instrument
+Group=instrument
+SupplementaryGroups=dialout gpio
+RuntimeDirectory=instrument-daemon
+WorkingDirectory=/run/instrument-daemon
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=-/etc/default/instrument-daemon
+ExecStart=/usr/bin/python3 -u /usr/local/bin/daemon_template.py --state-path /run/instrument-daemon/state.json
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+ReadWritePaths=/run/instrument-daemon
+
+[Install]
+WantedBy=multi-user.target

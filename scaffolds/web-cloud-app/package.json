@@ -1,0 +1,26 @@
+{
+  "name": "cyber-physical-web-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Strict TypeScript + Vite SPA and Zero-Trust Edge Proxy Starter",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "eslint": "^9.16.0",
+    "globals": "^25.13.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8"
+  }
+}

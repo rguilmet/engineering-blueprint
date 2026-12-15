@@ -1,0 +1,25 @@
+# Treat C headers as C++ for language statistics
+*.h linguist-language=C++
+
+# Enforce LF line endings across cross-platform source, scripts, configs, and docs
+*.ino text eol=lf
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.kt text eol=lf
+*.kts text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.cff text eol=lf
+*.sh text eol=lf
+*.service text eol=lf
+*.scad text eol=lf
+*.csv text eol=lf

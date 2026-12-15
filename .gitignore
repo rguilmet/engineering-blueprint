@@ -1,0 +1,77 @@
+# Build & Compiled Artifacts
+build/
+build_artifacts/
+dist/
+.pio/
+*.bin
+*.elf
+*.map
+*.o
+*.a
+*.d
+
+# Node / Web / Cloud Tooling
+node_modules/
+.wrangler/
+
+# Android / Gradle
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE & Local Workspace
+.vscode/
+.idea/
+scratch/
+*.bak
+
+# AI Local Context (keep separate from public docs/)
+.agents/
+GEMINI.md
+gemini.md
+session_handoff.md
+docs/session_handoff.md
+docs/hyper-context-anchor.md
+
+# Secrets, Credentials & Private Runtime Configs
+.secrets.local
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.tfstate
+*.tfstate.backup
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# Generated Reports, Captures & Private References
+reference/
+test/
+docs/test_results/
+docs/pdfs/
+*.pdf
+plots/
+temp_cal/
+output/
+*.xlsx
+docs/mechanical/**/*.log
+docs/mechanical/**/*.cfg
+docs/mechanical/cad/step/*.par
+docs/mechanical/cad/step/*.asm

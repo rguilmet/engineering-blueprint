@@ -1,0 +1,10 @@
+name = "cyber-physical-edge-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://example.com,http://localhost:5173"
+UPSTREAM_URL = "https://api.example.com/v1/telemetry"
+CACHE_TTL_SECONDS = "300"
+
+# Bind secrets via `wrangler secret put UPSTREAM_API_KEY` or gitignored `.dev.vars` locally.

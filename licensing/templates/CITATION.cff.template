@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "<PROJECT_NAME>: <SHORT_SUBTITLE>"
+message: "If you use this software, hardware design, or documentation, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Guilmet"
+    given-names: "Roland"
+    alias: "rguilmet"
+repository-code: "https://github.com/rguilmet/<REPO_SLUG>"
+url: "https://github.com/rguilmet/<REPO_SLUG>"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords:
+  - "field-instrument"
+  - "esp32-s3"
+  - "open-hardware"

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "engineering-blueprint: Cyber-Physical, Cloud & Open-Source Engineering Playbook"
+message: "If you use these standards, patterns, or starter scaffolds in your project or publication, please cite this repository. Code scaffolds and scripts are MIT licensed; playbook documentation is CC-BY-4.0 licensed."
+type: software
+authors:
+  - family-names: "Guilmet"
+    given-names: "Roland"
+    alias: "rguilmet"
+repository-code: "https://github.com/rguilmet/engineering-blueprint"
+url: "https://github.com/rguilmet/engineering-blueprint"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - "cyber-physical-systems"
+  - "esp32-s3"
+  - "freertos"
+  - "lvgl"
+  - "systemd"
+  - "ble"
+  - "zero-trust"
+  - "finops"
+  - "open-source-hardware"
