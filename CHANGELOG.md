@@ -5,6 +5,15 @@ All notable changes to `engineering-blueprint` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-26
+
+### Added
+- `style-guides/powershell-tooling.md`: PowerShell 5.1/7.x scripting standard applying to project tools, reusable utilities, and throwaway one-offs (mandatory `$ScriptName` + SemVer `$ScriptVersion`, Start/End timestamp/duration/host/PS banner, dual console + `.\results\` session log, 3-tier script placement, Reuse-Before-Write gate, 2-Use OR Functional-Evolution promotion rule, `-LiteralPath` safety, and AST parse gate).
+
+### Changed
+- `scripts/verify_blueprint.py v1.0.1`: Added `style-guides/powershell-tooling.md` to `REQUIRED_PATHS`.
+- Updated `README.md` (`v1.1.0`) Repository Map.
+
 ## [1.0.0] - 2026-12-15
 
 ### Added

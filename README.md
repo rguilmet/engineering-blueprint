@@ -1,6 +1,6 @@
 # engineering-blueprint
 
-**Version:** `v1.0.0` | **Code License:** `MIT` | **Docs License:** `CC-BY-4.0` | **Author:** Roland Guilmet (`rguilmet`)
+**Version:** `v1.1.0` | **Code License:** `MIT` | **Docs License:** `CC-BY-4.0` | **Author:** Roland Guilmet (`rguilmet`)
 
 A portable, AI-collaborative **5-Tier Cyber-Physical, Cloud, and Open-Source Engineering Playbook**. It codifies the production architecture, safety invariants, observability contracts, security/FinOps guardrails, licensing templates, and clean starter scaffolds distilled across the Field Instrument Ecosystem.
 
@@ -27,6 +27,7 @@ A portable, AI-collaborative **5-Tier Cyber-Physical, Cloud, and Open-Source Eng
 * [Embedded C/C++17 (ESP32-S3 / FreeRTOS / LVGL)](style-guides/embedded-esp32s3-cpp17.md)
 * [Linux SBC & systemd Daemons](style-guides/linux-sbc-systemd.md)
 * [Python 3 CLI & CI Tooling](style-guides/python-tooling.md)
+* [PowerShell 5.1/7.x CLI & Utility Tooling](style-guides/powershell-tooling.md)
 * [Mobile Companion (Kotlin / Compose / BLE)](style-guides/mobile-kotlin-compose-ble.md)
 * [Web & Cloud Applications (TypeScript / Vite)](style-guides/web-cloud-typescript-vite.md)
 * [Electrical & Parametric Mechanical Co-Design](style-guides/electrical-mechanical-codesign.md)

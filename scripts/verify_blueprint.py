@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 __filename__ = os.path.basename(__file__)
-__version__ = "v1.0.0"
+__version__ = "v1.0.1"
 
 REQUIRED_PATHS = [
     ".gitignore",
@@ -27,6 +27,7 @@ REQUIRED_PATHS = [
     "style-guides/embedded-esp32s3-cpp17.md",
     "style-guides/linux-sbc-systemd.md",
     "style-guides/python-tooling.md",
+    "style-guides/powershell-tooling.md",
     "style-guides/mobile-kotlin-compose-ble.md",
     "style-guides/web-cloud-typescript-vite.md",
     "style-guides/electrical-mechanical-codesign.md",
